@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BottomNav</string>
+    <string name="home_screen">Home</string>
+    <string name="notification_screen">Notifications</string>
+    <string name="settings_screen">Settings</string>
+    <string name="profile_screen">Profile</string>
+    <string name="ubication_screen">Ubication</string>
+    <string name="fab_share">Share</string>
+    <string name="fab_language">Language</string>
+    <string name="fab_camera">Camera</string>
+</resources>

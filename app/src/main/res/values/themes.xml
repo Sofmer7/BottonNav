@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.BottomNav" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="green" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenIconBackgroundColor">@color/horse</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/k</item>
+        <item name="postSplashScreenTheme">@style/Theme.BottomNav</item>
+    </style>
+</resources>
